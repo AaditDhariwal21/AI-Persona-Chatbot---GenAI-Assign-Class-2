@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scaler Persona Chat — Talk to Anshuman, Abhimanyu & Kshitij</title>
+  <meta name="description" content="Chat with AI-powered personas of Scaler & InterviewBit founders — Anshuman Singh, Abhimanyu Saxena, and Kshitij Mishra. Get career advice, interview tips, and DSA guidance." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div id="app">
+
+    <!-- ===== HEADER ===== -->
+    <header id="app-header">
+      <div class="header-brand">
+        <div class="brand-icon">💬</div>
+        <div class="brand-text">
+          <h1>Scaler Persona Chat</h1>
+          <p class="brand-sub">Powered by AI · Inspired by real people</p>
+        </div>
+      </div>
+      <nav id="persona-tabs" class="persona-tabs" aria-label="Select a persona">
+        <!-- Tabs injected by JS -->
+      </nav>
+    </header>
+
+    <!-- ===== MAIN CHAT ===== -->
+    <main id="chat-area">
+
+      <!-- Active Persona Indicator -->
+      <div id="persona-indicator" class="persona-indicator">
+        <div id="persona-avatar" class="indicator-avatar">AS</div>
+        <div class="indicator-info">
+          <span id="persona-name" class="indicator-name">Anshuman Singh</span>
+          <span id="persona-title" class="indicator-title">Co-founder, Scaler & InterviewBit</span>
+          <span id="persona-tagline" class="indicator-tagline">Ex-Facebook Engineer · 2x ACM ICPC World Finalist</span>
+        </div>
+      </div>
+
+      <!-- Chat Messages -->
+      <div id="chat-messages" class="chat-messages">
+        <!-- Messages injected by JS -->
+      </div>
+
+      <!-- Typing Indicator -->
+      <div id="typing-indicator" class="typing-indicator">
+        <div class="typing-avatar">AS</div>
+        <div class="typing-content">
+          <span class="typing-name">Anshuman Singh</span>
+          <div class="typing-dots">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Suggestion Chips -->
+      <div id="suggestion-chips" class="suggestion-chips">
+        <!-- Chips injected by JS -->
+      </div>
+
+      <!-- Input Area -->
+      <div id="input-area" class="input-area">
+        <div class="input-wrapper">
+          <textarea
+            id="chat-input"
+            class="chat-input"
+            placeholder="Type your message..."
+            rows="1"
+            aria-label="Type your message"
+          ></textarea>
+          <button id="send-btn" class="send-btn" aria-label="Send message">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+        </div>
+        <p class="input-disclaimer">AI-generated responses. Not the real person. For educational purposes only.</p>
+      </div>
+    </main>
+
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
